@@ -1,0 +1,34 @@
+{
+ "source": "cmi-acim",
+ "description": "Mechanical fixes for hard-wrap artifacts in the cmi-acim Sparkly Edition markdown. The source files wrap lines mid-sentence and occasionally lose the space after punctuation (e.g. 'Source,Which'). Wording is not altered; affected passages were spot-checked for agreement against the other included edition.",
+ "patches": [
+  {
+   "id": "missing-space-comma",
+   "scope": null,
+   "find": ",([A-Za-z])",
+   "replace": ", \\1",
+   "reason": "84 occurrences of a lost space after a comma (wrap artifact, e.g. 'their Source,Which is far beyond human evaluation')."
+  },
+  {
+   "id": "missing-space-period",
+   "scope": null,
+   "find": "\\.([A-Z])",
+   "replace": ". \\1",
+   "reason": "73 occurrences of a lost space after a sentence period (e.g. 'conviction.Without conviction'). Only fires before uppercase, so abbreviations like 'p. 77' are unaffected."
+  },
+  {
+   "id": "missing-space-semi",
+   "scope": null,
+   "find": ";([A-Za-z])",
+   "replace": "; \\1",
+   "reason": "5 occurrences of a lost space after a semicolon (e.g. 'shares;Whose holiness')."
+  },
+  {
+   "id": "ws-before-period",
+   "scope": null,
+   "find": "(?<!\\.) +\\.(?!\\.)",
+   "replace": ".",
+   "reason": "1 occurrence of whitespace before a period ('when you return .'). Guarded so ellipses are untouched."
+  }
+ ]
+}

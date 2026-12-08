@@ -1,0 +1,34 @@
+{
+ "source": "wikisource",
+ "description": "Mechanical fixes for transcription artifacts in the Wikisource wikitext. Wording is not altered.",
+ "patches": [
+  {
+   "id": "spaced-ellipsis",
+   "scope": null,
+   "find": "(?:\\. ){2}\\.(?!\\.)",
+   "replace": "...",
+   "reason": "Wikisource lesson 69 writes the ellipsis as '. . .' ('will be hidden from me, . . . if you are tempted...'); the standard form is '...'. Must run before doubled-period."
+  },
+  {
+   "id": "drop-lesson-label",
+   "scope": "wb:lesson:*",
+   "find": "^LESSON \\d+$",
+   "replace": "",
+   "reason": "Wikisource lesson pages open with a bold page label ('''LESSON 141''') that duplicates the generated '## Lesson N' heading. Removed; the heading carries the information."
+  },
+  {
+   "id": "doubled-period",
+   "scope": null,
+   "find": "\\. \\.(?!\\.)",
+   "replace": ".",
+   "reason": "1 occurrence of a doubled period with space ('...means for truth. . When the Holy Spirit...' in T-17.VII) — transcription artifact; the standard text has a single period."
+  },
+  {
+   "id": "ws-before-period",
+   "scope": null,
+   "find": "(?<!\\.) +\\.(?!\\.)",
+   "replace": ".",
+   "reason": "9 occurrences of whitespace before a period, e.g. lesson ideas ending '...Kingdom of Heaven .'. Guarded so ellipses are untouched."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "acim-book-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static SPA for reading and diffing ACIM markdown variants",
+  "dependencies": {
+    "diff": "^5.2.0",
+    "marked": "^12.0.0"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  }
+}

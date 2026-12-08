@@ -1,0 +1,22 @@
+{
+  "files": {
+    "cmi-acim-6c7d3f3.tar.gz": {
+      "fetched_at": "2026-12-08T09:03:16+00:00",
+      "sha256": "4913d861ebfb49f3a77515e5dccb0e88debe6baf8b94ff4d35f0ea3f78dab437",
+      "size": 1796961,
+      "url": "https://github.com/Christ-Mind-Teachings/cmi-acim/archive/6c7d3f337bb6164fb1ebe0dbf9dc16899765415c.tar.gz"
+    },
+    "wikisource-acim.json": {
+      "fetched_at": "2026-12-08T09:04:42+00:00",
+      "sha256": "5a855c35a32c1022d4baa5d8b06c68814c357dd9b11d4e995e0c9b391a196d9a",
+      "size": 2803573,
+      "url": "https://en.wikisource.org/w/api.php (bulk export)"
+    },
+    "wikisource-talk-acim.json": {
+      "fetched_at": "2026-12-08T11:56:56+00:00",
+      "sha256": "91c0e3c5d05bce96678d85d04352b8bbcae5d7975153d61f0899c2506beaef98",
+      "size": 19693,
+      "url": "https://en.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Talk:A%20Course%20in%20Miracles"
+    }
+  }
+}

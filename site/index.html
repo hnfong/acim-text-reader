@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Course in Miracles — reader &amp; diff</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="title">A Course in Miracles</div>
+  <nav class="modes">
+    <button id="nav-toggle" class="mode-btn" aria-label="Toggle contents">☰</button>
+    <button id="mode-read" class="mode-btn active">Read</button>
+    <button id="mode-diff" class="mode-btn">Diff</button>
+  </nav>
+  <div class="controls">
+    <label id="version-label-read">Version
+      <select id="version-read"></select>
+    </label>
+    <span id="diff-controls" hidden>
+      <label>A <select id="version-a"></select></label>
+      <label>B <select id="version-b"></select></label>
+      <span class="ignore-group">ignore:
+        <label><input type="checkbox" id="ig-case" checked>case</label>
+        <label><input type="checkbox" id="ig-punct">punctuation</label>
+        <label><input type="checkbox" id="ig-quotes" checked>quotes/dashes</label>
+        <label><input type="checkbox" id="ig-ws" checked>whitespace</label>
+      </span>
+      <label class="show-id"><input type="checkbox" id="show-identical">show identical</label>
+    </span>
+  </div>
+</header>
+
+<div id="diff-summary" hidden></div>
+
+<div id="layout">
+  <nav id="sidebar">
+    <div id="tree"></div>
+  </nav>
+  <main id="content">
+    <div id="scope-title"></div>
+    <article id="body"><p class="placeholder">Loading…</p></article>
+  </main>
+</div>
+
+<footer id="attribution">
+  <div id="attribution-loading" class="attr-note">Loading attribution…</div>
+  <div id="attribution-content" hidden>
+    <p id="attr-work"></p>
+    <details>
+      <summary>Legal status of the underlying work</summary>
+      <div id="attr-legal"></div>
+    </details>
+    <details>
+      <summary>Sparkly Edition repository license (MIT)</summary>
+      <div id="attr-sparkly-license" class="attr-license"></div>
+    </details>
+    <details>
+      <summary>Sources &amp; libraries</summary>
+      <div id="attr-sources"></div>
+    </details>
+    <p id="attr-generated" class="attr-note"></p>
+  </div>
+</footer>
+
+<script src="vendor/diff.min.js"></script>
+<script src="vendor/marked.umd.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

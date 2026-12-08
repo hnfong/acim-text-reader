@@ -1,0 +1,19 @@
+[
+ {
+  "key": "wikisource-acim.json",
+  "type": "wikisource",
+  "prefix": "A Course in Miracles",
+  "url": "https://en.wikisource.org/w/api.php (bulk export)",
+  "notes": "All Wikisource pages under 'A Course in Miracles' title, wikitext + revid."
+ },
+ {
+  "key": "wikisource-talk-acim.json",
+  "url": "https://en.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Talk:A%20Course%20in%20Miracles",
+  "notes": "Wikisource talk page for ACIM: edition/source info and the 2003 court judgment invalidating the copyright; used for attribution text."
+ },
+ {
+  "key": "cmi-acim-6c7d3f3.tar.gz",
+  "url": "https://github.com/Christ-Mind-Teachings/cmi-acim/archive/6c7d3f337bb6164fb1ebe0dbf9dc16899765415c.tar.gz",
+  "notes": "Sparkly Edition (FIP-based), Jekyll markdown, pinned to commit 6c7d3f337bb6164fb1ebe0dbf9dc16899765415c."
+ }
+]

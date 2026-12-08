@@ -1,0 +1,51 @@
+{
+ "work": {
+  "title": "A Course in Miracles",
+  "claimed_author": "Jesus Christ (as dictated to the scribe)",
+  "scribe": "Helen Schucman",
+  "assistant_typist": "William Thetford (Thetford assisted with typing)",
+  "scope_note": "This project reproduces the three main volumes (Text, Workbook for Students, Manual for Teachers) plus Preface and Clarification of Terms."
+ },
+ "underlying_work_legal": {
+  "edition": "1975, 1e",
+  "source": "acim.home.att.net (acim.home.att.net/) — public domain version",
+  "notes": "For proof of Public Domain see #Full text of the court judgement \"Based upon the facts as found above and the conclusions of law just set forth, judgment will be entered dismissing the complaint and granting judgment invalidating the copyright with costs to the defendants.\"  New York, NY _________________________ October 24, 2003 ROBERT W. SWEET U.S.D.J. page 32 of 32 of the judgement (www.nysd.uscourts.gov/courtweb/pdf/D02NYSC/03-08697.PDF) Working Link to Copyright Ruling 9/16/16 (www.circleofa.org/wp-content/uploads/CopyrightVerdict.pdf)",
+  "talk_page": {
+   "url": "https://en.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Talk:A%20Course%20in%20Miracles",
+   "sha256": "91c0e3c5d05bce96678d85d04352b8bbcae5d7975153d61f0899c2506beaef98",
+   "fetched_at": "2026-12-08T11:56:56+00:00"
+  }
+ },
+ "sparkly_license": "MIT License\n\nCopyright (c) 2019 Richard R. Mercer\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+ "variants": {
+  "wikisource": {
+   "source_file": "wikisource-acim.json",
+   "url": "https://en.wikisource.org/w/api.php (bulk export)",
+   "sha256": "5a855c35a32c1022d4baa5d8b06c68814c357dd9b11d4e995e0c9b391a196d9a",
+   "fetched_at": "2026-12-08T09:04:42+00:00"
+  },
+  "sparkly": {
+   "source_file": "cmi-acim-6c7d3f3.tar.gz",
+   "url": "https://github.com/Christ-Mind-Teachings/cmi-acim/archive/6c7d3f337bb6164fb1ebe0dbf9dc16899765415c.tar.gz",
+   "sha256": "4913d861ebfb49f3a77515e5dccb0e88debe6baf8b94ff4d35f0ea3f78dab437",
+   "fetched_at": "2026-12-08T09:03:16+00:00"
+  }
+ },
+ "libraries": [
+  {
+   "name": "marked",
+   "desc": "Markdown parser",
+   "license": "MIT",
+   "license_file": "vendor/LICENSE.marked",
+   "homepage": "https://marked.js.org"
+  },
+  {
+   "name": "jsdiff (diff)",
+   "desc": "Diff algorithm library",
+   "license": "BSD-3-Clause",
+   "license_file": "vendor/LICENSE.diff",
+   "homepage": "https://github.com/kpdecker/jsdiff"
+  }
+ ],
+ "generated_note": "All book text on this page is generated programmatically from the cited sources; quoted legal texts were copied programmatically from the cached source files, never hand-transcribed."
+}
