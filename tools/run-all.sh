@@ -2,7 +2,13 @@
 # Reproduce the whole pipeline from cached sources.
 set -e
 cd "$(dirname "$0")/.."
-python3 tools/fetch.py --verify
+# verify cached sources; if anything is missing/corrupt, re-fetch, then
+# re-verify (deleting sources/raw/ is safe and self-healing here)
+python3 tools/fetch.py --verify || {
+  echo "--- source verification failed; re-fetching ---"
+  python3 tools/fetch.py
+  python3 tools/fetch.py --verify
+}
 python3 tools/normalize.py
 python3 tools/diffsources.py > /dev/null
 python3 tools/verify.py

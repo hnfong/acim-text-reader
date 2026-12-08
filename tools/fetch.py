@@ -137,6 +137,10 @@ def main() -> int:
     ap.add_argument("--only", help="fetch only keys containing this substring")
     args = ap.parse_args()
 
+    if not SPECS.exists():
+        print(f"error: {SPECS} missing — this file holds the source "
+              "URLs; restore it before fetching", file=sys.stderr)
+        return 1
     specs = json.loads(SPECS.read_text())
     manifest = load_manifest()
     last_fetch = [0.0]
